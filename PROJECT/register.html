@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LearnHub - Registration</title>
+</head>
+<body>
+
+<header>
+    <h1>Student Registration Form</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="courses.html">Courses</a> |
+    <a href="course-details.html">Course Details</a> |
+    <a href="register.html">Register</a> |
+    <a href="about.html">About Us</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<hr>
+
+<main>
+    <form>
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+        placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+        placeholder="Enter phone number" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label for="qualification">Educational Qualification:</label><br>
+
+        <select id="qualification" name="qualification" required>
+            <option value="">Select Qualification</option>
+            <option value="SSLC">SSLC</option>
+            <option value="Plus Two">Plus Two</option>
+            <option value="Diploma">Diploma</option>
+            <option value="Degree">Degree</option>
+            <option value="Post Graduation">Post Graduation</option>
+        </select>
+        <br><br>
+
+        <label for="course">Select Course:</label><br>
+
+        <select id="course" name="course" required>
+            <option value="">Select Course</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+        </select>
+        <br><br>
+
+        <label>Preferred Learning Mode:</label><br>
+
+        <input type="radio" id="online" name="mode" value="Online">
+        <label for="online">Online</label>
+
+        <input type="radio" id="offline" name="mode" value="Offline">
+        <label for="offline">Offline</label>
+        <br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the terms and conditions</label>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</main>
+
+<footer>
+    <p>LearnHub Student Registration</p>
+</footer>
+
+</body>
+</html>
